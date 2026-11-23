@@ -26,7 +26,7 @@ GROUP BY Contract;
 
 -- Result:
 -- Month-to-month | 3,875 total | 1,655 churned | 42.71%
--- One year       | 1,472 total |   166 churned | 11.27%
+-- One year       | 1,473 total |   166 churned | 11.27%
 -- Two year       | 1,695 total |    48 churned |  2.83%
 
 
