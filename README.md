@@ -9,7 +9,7 @@ Identify the factors most associated with customer churn and suggest data-backed
 ## Data & Method
 
 - **Dataset:** IBM Telco Customer Churn sample dataset (7,043 customer records, 21 columns)
-- **Tools:** SQL (data extraction, filtering, segmentation) → Google Sheets (pivot analysis, visualization)
+- **Tools:** SQL (data extraction, filtering, segmentation) → Google Sheets (summary tables, visualization)
 - **Overall churn rate:** 26.54% (1,869 of 7,043 customers)
 
 All SQL queries used in this analysis are available in [`sql_queries.sql`](./sql_queries.sql).
